@@ -1,0 +1,4 @@
+langsmith
+openevals
+openai
+python-dotenv
